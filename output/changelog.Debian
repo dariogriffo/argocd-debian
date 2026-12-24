@@ -1,0 +1,12 @@
+argocd (FULL_VERSION) stable; urgency=low
+
+  ## v3.6.7 (2026-12-15)
+
+  - Security patch release. Most fixes are server side (status badge SVG
+    escaping, extension proxy headers, implicit bare git repositories,
+    PodLogs on cyclic parentRefs, the kustomize Helm wrapper refusing a
+    post-renderer, ARGOCD_GPG_ENABLED=false handling); the CLI is rebuilt
+    from the same tag.
+
+  The complete upstream changelog lives at
+  https://github.com/argoproj/argo-cd/releases

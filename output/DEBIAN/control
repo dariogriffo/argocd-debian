@@ -1,0 +1,21 @@
+Source: argocd
+Section: admin
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Homepage: https://argo-cd.readthedocs.io/
+Package: argocd
+Version: argocd_VERSION-BUILD_VERSION~griffo
+Architecture: SUPPORTED_ARCHITECTURES
+Depends: ca-certificates
+Suggests: xdg-utils
+Description: command-line interface for Argo CD
+ argocd is the official command-line client for Argo CD, the declarative
+ GitOps continuous delivery tool for Kubernetes. It logs in to an Argo CD API
+ server (including SSO), creates, syncs, diffs, rolls back and deletes
+ applications and ApplicationSets, and manages projects, repositories,
+ repository credentials, clusters, certificates, GPG keys and accounts. With
+ --core it talks to the Kubernetes API directly, without the API server.
+ .
+ This package contains only the CLI, installed as /usr/bin/argocd with bash,
+ zsh and fish completions. The Argo CD server components run in Kubernetes
+ and are not included.
